@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "fx": {
-   "USD": 92.97,
-   "GBP": 120.7,
-   "CAD": 65.2,
-   "AUD": 61.52,
-   "NZD": 50.23
+   "USD": 92.98,
+   "GBP": 120.4,
+   "CAD": 65.16,
+   "AUD": 61.07,
+   "NZD": 49.92
   }
  },
  "config": {
@@ -215,7 +215,7 @@
    "prices": {
     "USA": 13.99,
     "UK": 11.7,
-    "Canada": 40,
+    "Canada": 39.97,
     "Australia": 15.5,
     "NZ": 19
    },
@@ -237,9 +237,9 @@
    "status": "Not Started",
    "prices": {
     "USA": 46.97,
-    "UK": 37.67,
+    "UK": 33.86,
     "Canada": 63.99,
-    "Australia": 75.95,
+    "Australia": 67.8,
     "NZ": 58.43
    },
    "stock": {
@@ -341,18 +341,18 @@
     {
      "site": "Board Games India",
      "url": "https://www.boardgamesindia.com/bites-board-game-tables-com",
-     "price": 4000,
+     "price": 4500,
      "stock": "Out of stock",
-     "discounted": true,
+     "discounted": false,
      "verified": true
     }
    ],
    "india": {
-    "price": 4000,
+    "price": 4500,
     "source": "Board Games India",
     "url": "https://www.boardgamesindia.com/bites-board-game-tables-com",
     "stock": "Out of stock",
-    "discount": 0,
+    "discount": 0.1,
     "verified": true
    }
   },
@@ -368,7 +368,7 @@
     "UK": null,
     "Canada": 75.99,
     "Australia": 67.95,
-    "NZ": 83.08035855
+    "NZ": 83.39836455000001
    },
    "stock": {
     "USA": "",
@@ -517,7 +517,7 @@
     "UK": 20.49,
     "Canada": 27.95,
     "Australia": 39.95,
-    "NZ": 48.845626550000006
+    "NZ": 49.032592550000004
    },
    "stock": {
     "USA": "In stock",
@@ -714,7 +714,7 @@
     "UK": 34.99,
     "Canada": 57.95,
     "Australia": 77.95,
-    "NZ": 95.30704855
+    "NZ": 95.67185455
    },
    "stock": {
     "USA": "In stock",
@@ -815,9 +815,9 @@
    "prices": {
     "USA": 32.99,
     "UK": 27.19,
-    "Canada": 43.99,
-    "Australia": 72,
-    "NZ": 99.99
+    "Canada": 43.95,
+    "Australia": 69.85,
+    "NZ": 77.26161955
    },
    "stock": {
     "USA": "In stock",
@@ -900,7 +900,7 @@
     "NZ": 69.99
    },
    "stock": {
-    "USA": "In stock",
+    "USA": "Out of stock",
     "UK": "In stock",
     "Canada": "In stock",
     "Australia": "In stock",
@@ -1015,7 +1015,7 @@
     "UK": 18.49,
     "Canada": 26.94,
     "Australia": 47.99,
-    "NZ": 59.23831305
+    "NZ": 59.46505905000001
    },
    "stock": {
     "USA": "In stock",
@@ -1103,7 +1103,7 @@
     "UK": null,
     "Canada": 34.99,
     "Australia": 35.95,
-    "NZ": 43.95495055000001
+    "NZ": 44.12319655
    },
    "stock": {
     "USA": "In stock",
@@ -1165,7 +1165,7 @@
     "USA": 28.79,
     "UK": 26.9,
     "Canada": 37.95,
-    "Australia": 50.78,
+    "Australia": 51.95,
     "NZ": 38.99
    },
    "stock": {
@@ -1595,18 +1595,18 @@
     {
      "site": "Board Games India",
      "url": "https://www.boardgamesindia.com/junk-art-revolution-en-gb-6080",
-     "price": 5800,
-     "stock": "Out of stock",
-     "discounted": false,
+     "price": 5220,
+     "stock": "Pre-order",
+     "discounted": true,
      "verified": true
     }
    ],
    "india": {
-    "price": 5800,
+    "price": 5220,
     "source": "Board Games India",
     "url": "https://www.boardgamesindia.com/junk-art-revolution-en-gb-6080",
-    "stock": "Out of stock",
-    "discount": 0.1,
+    "stock": "Pre-order",
+    "discount": 0,
     "verified": true
    }
   },
@@ -1865,10 +1865,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 19.95,
-    "UK": 17.14,
+    "UK": 16.97,
     "Canada": 32.99,
     "Australia": 43.99,
-    "NZ": 54.95897155
+    "NZ": 55.16933755
    },
    "stock": {
     "USA": "In stock",
@@ -2064,7 +2064,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 49.95,
+    "USA": 37.47,
     "UK": 37,
     "Canada": 46.99,
     "Australia": 77.95,
@@ -2217,7 +2217,7 @@
     "UK": 39.99,
     "Canada": 54.99,
     "Australia": 61.97,
-    "NZ": 105
+    "NZ": 88.30776055000001
    },
    "stock": {
     "USA": "In stock",
@@ -2280,7 +2280,7 @@
     "UK": 34.99,
     "Canada": 46.95,
     "Australia": 59.99,
-    "NZ": 100.19772455
+    "NZ": 100.58125055000001
    },
    "stock": {
     "USA": "In stock",
@@ -2316,7 +2316,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 59.99,
+    "USA": 59.47,
     "UK": 56.15,
     "Canada": 98.99,
     "Australia": 99.95,
@@ -2333,18 +2333,18 @@
     {
      "site": "Board Games India",
      "url": "https://www.boardgamesindia.com/planet-unknown-retail-edition-adam-s-apple-games",
-     "price": 7200,
+     "price": 8000,
      "stock": "Pre-order",
-     "discounted": true,
+     "discounted": false,
      "verified": true
     }
    ],
    "india": {
-    "price": 7200,
+    "price": 8000,
     "source": "Board Games India",
     "url": "https://www.boardgamesindia.com/planet-unknown-retail-edition-adam-s-apple-games",
     "stock": "Pre-order",
-    "discount": 0,
+    "discount": 0.1,
     "verified": true
    }
   },
@@ -2358,7 +2358,7 @@
    "prices": {
     "USA": 19.99,
     "UK": 16.99,
-    "Canada": 27.99,
+    "Canada": 25.95,
     "Australia": 29.99,
     "NZ": 45.56
    },
@@ -2469,7 +2469,7 @@
     "UK": 29.74,
     "Canada": 45.94,
     "Australia": 55.96,
-    "NZ": 85.52569655
+    "NZ": 85.85306255
    },
    "stock": {
     "USA": "In stock",
@@ -2621,7 +2621,7 @@
     "UK": 27.19,
     "Canada": 46.99,
     "Australia": 57.99,
-    "NZ": 70.24233405000001
+    "NZ": 70.51120005
    },
    "stock": {
     "USA": "In stock",
@@ -3021,7 +3021,7 @@
     "UK": 17.97,
     "Canada": 17.99,
     "Australia": 27.95,
-    "NZ": 32.33959505
+    "NZ": 32.46338105
    },
    "stock": {
     "USA": "In stock",
@@ -3295,7 +3295,7 @@
    "prices": {
     "USA": 28.99,
     "UK": 40.99,
-    "Canada": 44.82,
+    "Canada": 44.79,
     "Australia": 62.11,
     "NZ": 62.17
    },
@@ -3473,11 +3473,11 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 26.68,
+    "USA": 27.95,
     "UK": 20.49,
     "Canada": 22.49,
     "Australia": 36.95,
-    "NZ": 31.728260549999998
+    "NZ": 31.84970655
    },
    "stock": {
     "USA": "In stock",
@@ -3725,7 +3725,7 @@
     "UK": 14.99,
     "Canada": 19.95,
     "Australia": 27,
-    "NZ": 31.11692605
+    "NZ": 31.23603205
    },
    "stock": {
     "USA": "In stock",
@@ -3757,7 +3757,7 @@
     "UK": 46.5,
     "Canada": 57.95,
     "Australia": 89.95,
-    "NZ": 114.86975255
+    "NZ": 115.30943855000001
    },
    "stock": {
     "USA": "In stock",
@@ -4288,7 +4288,7 @@
    "prices": {
     "USA": 19.95,
     "UK": 13.96,
-    "Canada": 18.95,
+    "Canada": 17.95,
     "Australia": 30,
     "NZ": 54.99
    },
