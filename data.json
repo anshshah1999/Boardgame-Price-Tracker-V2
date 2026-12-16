@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "fx": {
    "USD": 92,
    "GBP": 117.99,
@@ -237,7 +237,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 49.99,
-    "UK": 36.23,
+    "UK": 36.94,
     "Canada": 63.99,
     "Australia": 77.97,
     "NZ": 96.52315530000001
@@ -562,7 +562,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 31.99,
-    "UK": 26.58,
+    "UK": 26.51,
     "Canada": 39.95,
     "Australia": 61.9,
     "NZ": 71.24
@@ -710,7 +710,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 39.95,
+    "USA": 28.99,
     "UK": 34.99,
     "Canada": 57.95,
     "Australia": 77.95,
@@ -1211,7 +1211,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 26.89,
-    "UK": 25.7,
+    "UK": 24.99,
     "Canada": 31.96,
     "Australia": 25.95,
     "NZ": 31.329279300000003
@@ -1290,7 +1290,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 22.95,
+    "USA": 21.95,
     "UK": 13.99,
     "Canada": 20.99,
     "Australia": 32,
@@ -1636,7 +1636,7 @@
      "site": "Board Games India",
      "url": "https://www.boardgamesindia.com/kabuto-sumo-board-game-tables-com",
      "price": 4200,
-     "stock": "Pre-order",
+     "stock": "In stock",
      "discounted": false,
      "verified": true
     }
@@ -1645,7 +1645,7 @@
     "price": 4200,
     "source": "Board Games India",
     "url": "https://www.boardgamesindia.com/kabuto-sumo-board-game-tables-com",
-    "stock": "Pre-order",
+    "stock": "In stock",
     "discount": 0.1,
     "verified": true
    }
@@ -1986,7 +1986,7 @@
    "prices": {
     "USA": 29.99,
     "UK": 19.99,
-    "Canada": 33.99,
+    "Canada": 39.49,
     "Australia": 40,
     "NZ": 68.75539330000001
    },
@@ -2065,7 +2065,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 35.99,
-    "UK": 37,
+    "UK": 36.99,
     "Canada": 46.99,
     "Australia": 75,
     "NZ": 102.55962530000001
@@ -2213,7 +2213,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 59.99,
+    "USA": 49.99,
     "UK": 39.99,
     "Canada": 59.95,
     "Australia": 61.97,
@@ -3295,7 +3295,7 @@
    "prices": {
     "USA": 28.99,
     "UK": 40.99,
-    "Canada": 44.68,
+    "Canada": 44.65,
     "Australia": 61.18,
     "NZ": 77.21962177999998
    },
@@ -3473,7 +3473,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 23.95,
+    "USA": 26.68,
     "UK": 20.49,
     "Canada": 22.49,
     "Australia": 36.95,
@@ -4294,7 +4294,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 14.97,
+    "USA": 15.99,
     "UK": 13.96,
     "Canada": 17.95,
     "Australia": 30,
