@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "fx": {
-   "USD": 92.29,
-   "GBP": 117.9,
-   "CAD": 63.93,
-   "AUD": 59.44,
-   "NZD": 49.26
+   "USD": 92.31,
+   "GBP": 118.13,
+   "CAD": 63.94,
+   "AUD": 59.71,
+   "NZD": 49.43
   }
  },
  "config": {
@@ -237,7 +237,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 49.99,
-    "UK": 44.99,
+    "UK": 41.59,
     "Canada": 63.99,
     "Australia": 78,
     "NZ": 96.0479325
@@ -516,7 +516,7 @@
     "USA": 20.89,
     "UK": 20.49,
     "Canada": 27.95,
-    "Australia": 39.99,
+    "Australia": 39.95,
     "NZ": 62
    },
    "stock": {
@@ -562,7 +562,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 31.99,
-    "UK": 29.09,
+    "UK": 27.32,
     "Canada": 39.95,
     "Australia": 65.95,
     "NZ": 71.24
@@ -690,7 +690,7 @@
     "USA": 31.97,
     "UK": 29.99,
     "Canada": 40,
-    "Australia": 77.2,
+    "Australia": 79.05,
     "NZ": null
    },
    "stock": {
@@ -1163,10 +1163,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 31.99,
-    "UK": 26.85,
+    "UK": 27.28,
     "Canada": 37.95,
     "Australia": 40,
-    "NZ": 50.238272727272715
+    "NZ": 50.42453090909091
    },
    "stock": {
     "USA": "In stock",
@@ -1254,7 +1254,7 @@
     "UK": 22.4,
     "Canada": 29.71,
     "Australia": 32.97,
-    "NZ": 47.21141679545453
+    "NZ": 47.38645292181818
    },
    "stock": {
     "USA": "In stock",
@@ -1374,7 +1374,7 @@
     "UK": 21.95,
     "Canada": 43.94,
     "Australia": 29,
-    "NZ": 37.61443507045454
+    "NZ": 37.755367518181814
    },
    "stock": {
     "USA": "In stock",
@@ -1413,7 +1413,7 @@
     "USA": 32.12,
     "UK": 30,
     "Canada": 34.99,
-    "Australia": 69.99,
+    "Australia": 59.95,
     "NZ": 102.0546825
    },
    "stock": {
@@ -1768,7 +1768,7 @@
     "NZ": null
    },
    "stock": {
-    "USA": "In stock",
+    "USA": "Out of stock",
     "UK": "",
     "Canada": "",
     "Australia": "",
@@ -2213,7 +2213,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 49.99,
+    "USA": 59.99,
     "UK": 39.99,
     "Canada": 59.95,
     "Australia": 61.97,
@@ -2423,7 +2423,7 @@
     "UK": 12.99,
     "Canada": 17.95,
     "Australia": 23.99,
-    "NZ": 31.334896661363626
+    "NZ": 31.45230115454545
    },
    "stock": {
     "USA": "In stock",
@@ -2563,7 +2563,7 @@
      "site": "Board Games India",
      "url": "https://www.boardgamesindia.com/ra-standard-edition",
      "price": 5499,
-     "stock": "In stock",
+     "stock": "Pre-order",
      "discounted": false,
      "verified": false
     }
@@ -2757,7 +2757,7 @@
     "UK": null,
     "Canada": 59.95,
     "Australia": 94.99,
-    "NZ": 120.75552360681817
+    "NZ": 121.20796617272727
    },
    "stock": {
     "USA": "In stock",
@@ -2933,7 +2933,7 @@
     "UK": 16.99,
     "Canada": 26.95,
     "Australia": 35.99,
-    "NZ": 45.201885886363634
+    "NZ": 45.36947168545454
    },
    "stock": {
     "USA": "In stock",
@@ -3296,8 +3296,8 @@
     "USA": 28.99,
     "UK": 40.99,
     "Canada": 44.56,
-    "Australia": 61.18,
-    "NZ": 76.83643197363635
+    "Australia": 74.99,
+    "NZ": 79.9
    },
    "stock": {
     "USA": "In stock",
@@ -3500,7 +3500,7 @@
     "UK": 47.99,
     "Canada": 67.99,
     "Australia": 84.29,
-    "NZ": 126.0816825
+    "NZ": 105.86460020454544
    },
    "stock": {
     "USA": "In stock",
@@ -3638,7 +3638,7 @@
     "UK": 11.99,
     "Canada": 19.95,
     "Australia": 27.99,
-    "NZ": 38.130849
+    "NZ": 38.27221896
    },
    "stock": {
     "USA": "In stock",
@@ -3797,7 +3797,7 @@
     "UK": null,
     "Canada": 59.95,
     "Australia": 87.95,
-    "NZ": 134.38212195454543
+    "NZ": 134.88562018181815
    },
    "stock": {
     "USA": "In stock",
@@ -3893,7 +3893,7 @@
     "UK": 26.9,
     "Canada": 44.94,
     "Australia": 49,
-    "NZ": 62.78528134090909
+    "NZ": 63.018057503636356
    },
    "stock": {
     "USA": "In stock",
