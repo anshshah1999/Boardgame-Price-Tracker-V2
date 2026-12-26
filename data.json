@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "fx": {
    "USD": 92.89,
    "GBP": 118.67,
@@ -174,7 +174,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 13,
-    "UK": 19.46,
+    "UK": 19.42,
     "Canada": 20.95,
     "Australia": 26.95,
     "NZ": 44.99
@@ -240,7 +240,7 @@
     "UK": 44.99,
     "Canada": 63.99,
     "Australia": 63.98,
-    "NZ": 80.90292811363635
+    "NZ": 80.87690861090907
    },
    "stock": {
     "USA": "In stock",
@@ -444,7 +444,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 29.99,
+    "USA": 33.99,
     "UK": 27.15,
     "Canada": 44.99,
     "Australia": null,
@@ -494,7 +494,7 @@
     "UK": 21.9,
     "Canada": 29.95,
     "Australia": 39,
-    "NZ": 48.32052375
+    "NZ": 48.3049832
    },
    "stock": {
     "USA": "In stock",
@@ -628,7 +628,7 @@
     "UK": 50.88,
     "Canada": 79.94,
     "Australia": 88.95,
-    "NZ": 107.58724875
+    "NZ": 107.5526472
    },
    "stock": {
     "USA": "In stock",
@@ -714,7 +714,7 @@
     "UK": 34.99,
     "Canada": 57.95,
     "Australia": 77.95,
-    "NZ": 94.28247375
+    "NZ": 94.2521512
    },
    "stock": {
     "USA": "In stock",
@@ -817,7 +817,7 @@
     "UK": 27.19,
     "Canada": 43.95,
     "Australia": 67.99,
-    "NZ": 76.13959875
+    "NZ": 76.1151112
    },
    "stock": {
     "USA": "In stock",
@@ -934,7 +934,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 7.96,
-    "UK": 4.8,
+    "UK": 4.39,
     "Canada": 8.49,
     "Australia": 11.99,
     "NZ": 15.95
@@ -969,7 +969,7 @@
     "UK": 15.39,
     "Canada": 24.95,
     "Australia": 28.99,
-    "NZ": 38.64432375
+    "NZ": 38.631895199999995
    },
    "stock": {
     "USA": "In stock",
@@ -996,7 +996,7 @@
    },
    "stock": {
     "USA": "In stock",
-    "UK": "In stock",
+    "UK": "Out of stock",
     "Canada": "In stock",
     "Australia": "",
     "NZ": ""
@@ -1015,7 +1015,7 @@
     "UK": 16.59,
     "Canada": 26.94,
     "Australia": 47.99,
-    "NZ": 58.60148625
+    "NZ": 58.5826392
    },
    "stock": {
     "USA": "In stock",
@@ -1103,7 +1103,7 @@
     "UK": null,
     "Canada": 34.99,
     "Australia": 35.95,
-    "NZ": 43.48242375
+    "NZ": 43.468439200000006
    },
    "stock": {
     "USA": "In stock",
@@ -1166,7 +1166,7 @@
     "UK": 27.29,
     "Canada": 37.95,
     "Australia": 32,
-    "NZ": 40.46410909090908
+    "NZ": 40.451095272727265
    },
    "stock": {
     "USA": "In stock",
@@ -1211,10 +1211,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 26.89,
-    "UK": 24.99,
+    "UK": 23.13,
     "Canada": 34.94,
     "Australia": 25.95,
-    "NZ": 31.38717375
+    "NZ": 31.377079199999997
    },
    "stock": {
     "USA": "In stock",
@@ -1251,7 +1251,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 30.39,
-    "UK": 22.4,
+    "UK": 21.51,
     "Canada": 29.71,
     "Australia": 32.97,
     "NZ": 47.53268314772726
@@ -1374,7 +1374,7 @@
     "UK": 21.95,
     "Canada": 43.94,
     "Australia": 29,
-    "NZ": 37.87187710227272
+    "NZ": 37.859696981818175
    },
    "stock": {
     "USA": "In stock",
@@ -1414,7 +1414,7 @@
     "UK": 30,
     "Canada": 34.99,
     "Australia": 69.72,
-    "NZ": 87.97487316545454
+    "NZ": 88.13282382545452
    },
    "stock": {
     "USA": "In stock",
@@ -1531,7 +1531,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 35,
-    "UK": 29.99,
+    "UK": 27.07,
     "Canada": 46.95,
     "Australia": 51.97,
     "NZ": 89
@@ -1865,10 +1865,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 19.95,
-    "UK": 21.47,
+    "UK": 20.97,
     "Canada": 32.99,
     "Australia": 43.99,
-    "NZ": 54.36814875
+    "NZ": 54.3506632
    },
    "stock": {
     "USA": "In stock",
@@ -1988,7 +1988,7 @@
     "UK": 19.99,
     "Canada": 39.49,
     "Australia": 40,
-    "NZ": 68.88244875
+    "NZ": 68.8602952
    },
    "stock": {
     "USA": "In stock",
@@ -2028,7 +2028,7 @@
     "UK": 9.99,
     "Canada": 29.99,
     "Australia": 36.5,
-    "NZ": 51.949098750000005
+    "NZ": 51.932391200000005
    },
    "stock": {
     "USA": "In stock",
@@ -2068,7 +2068,7 @@
     "UK": 36.95,
     "Canada": 46.99,
     "Australia": 75,
-    "NZ": 102.74914875
+    "NZ": 102.7161032
    },
    "stock": {
     "USA": "In stock",
@@ -2277,10 +2277,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 39.97,
-    "UK": 34.99,
+    "UK": 34.56,
     "Canada": 46.95,
     "Australia": 59.99,
-    "NZ": 99.12057375
+    "NZ": 99.0886952
    },
    "stock": {
     "USA": "In stock",
@@ -2359,7 +2359,7 @@
     "USA": 19.99,
     "UK": 16.99,
     "Canada": 25.95,
-    "Australia": 34.95,
+    "Australia": 29.99,
     "NZ": 57
    },
    "stock": {
@@ -2469,7 +2469,7 @@
     "UK": 29.74,
     "Canada": 45.94,
     "Australia": 55.99,
-    "NZ": 72.51102375
+    "NZ": 72.4877032
    },
    "stock": {
     "USA": "In stock",
@@ -2621,7 +2621,7 @@
     "UK": 27.19,
     "Canada": 46.99,
     "Australia": 57.99,
-    "NZ": 69.48721125
+    "NZ": 69.4648632
    },
    "stock": {
     "USA": "In stock",
@@ -2658,7 +2658,7 @@
    "status": "Not Started",
    "prices": {
     "USA": 25.99,
-    "UK": 23.4,
+    "UK": 21.06,
     "Canada": 30,
     "Australia": 49.95,
     "NZ": 68.95
@@ -2700,8 +2700,8 @@
     "USA": 37.99,
     "UK": 31.99,
     "Canada": 49.99,
-    "Australia": 54.95,
-    "NZ": 66.46339875
+    "Australia": 48.99,
+    "NZ": 61.92809866909091
    },
    "stock": {
     "USA": "In stock",
@@ -2757,7 +2757,7 @@
     "UK": null,
     "Canada": 59.95,
     "Australia": 94.99,
-    "NZ": 121.48902136363635
+    "NZ": 121.54290032727272
    },
    "stock": {
     "USA": "In stock",
@@ -2929,11 +2929,11 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 21.62,
+    "USA": 21.49,
     "UK": 16.99,
     "Canada": 26.95,
     "Australia": 35.99,
-    "NZ": 45.509477693181815
+    "NZ": 45.49484121454545
    },
    "stock": {
     "USA": "In stock",
@@ -3020,8 +3020,8 @@
     "USA": 15.95,
     "UK": 17.97,
     "Canada": 17.99,
-    "Australia": 24.95,
-    "NZ": 31.549360056818177
+    "Australia": 25.78,
+    "NZ": 31.981647199999998
    },
    "stock": {
     "USA": "In stock",
@@ -3477,7 +3477,7 @@
     "UK": 20.49,
     "Canada": 26.95,
     "Australia": 36.95,
-    "NZ": 31.38717375
+    "NZ": 31.377079199999997
    },
    "stock": {
     "USA": "In stock",
@@ -3500,7 +3500,7 @@
     "UK": 47.99,
     "Canada": 57.95,
     "Australia": 92.38,
-    "NZ": 116.81482493181817
+    "NZ": 116.7772556654545
    },
    "stock": {
     "USA": "In stock",
@@ -3725,7 +3725,7 @@
     "UK": 14.99,
     "Canada": 19.95,
     "Australia": 27,
-    "NZ": 30.78241125
+    "NZ": 30.7725112
    },
    "stock": {
     "USA": "In stock",
@@ -3757,7 +3757,7 @@
     "UK": 46.5,
     "Canada": 57.95,
     "Australia": 89.95,
-    "NZ": 113.63487375
+    "NZ": 113.5983272
    },
    "stock": {
     "USA": "In stock",
@@ -3797,7 +3797,7 @@
     "UK": null,
     "Canada": 59.95,
     "Australia": 81.93,
-    "NZ": 103.60076430681816
+    "NZ": 103.56744486545453
    },
    "stock": {
     "USA": "In stock",
@@ -3834,10 +3834,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 55,
-    "UK": 42.01,
+    "UK": 43.99,
     "Canada": 59.99,
     "Australia": 67.2,
-    "NZ": 84.97462909090908
+    "NZ": 84.94730007272726
    },
    "stock": {
     "USA": "In stock",
@@ -4064,10 +4064,10 @@
    "status": "Not Started",
    "prices": {
     "USA": 44.99,
-    "UK": 39,
+    "UK": 35.1,
     "Canada": 49.49,
     "Australia": 65.95,
-    "NZ": 93.07294875
+    "NZ": 93.0430152
    },
    "stock": {
     "USA": "In stock",
@@ -4107,7 +4107,7 @@
     "UK": 17.94,
     "Canada": 17.95,
     "Australia": 20,
-    "NZ": 27.758598749999997
+    "NZ": 27.749671199999998
    },
    "stock": {
     "USA": "In stock",
@@ -4294,7 +4294,7 @@
    "discount": null,
    "status": "Not Started",
    "prices": {
-    "USA": 14.94,
+    "USA": 15.99,
     "UK": 13.96,
     "Canada": 17.95,
     "Australia": 30,
